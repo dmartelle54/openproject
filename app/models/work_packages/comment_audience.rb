@@ -54,8 +54,10 @@ module WorkPackages
     # Errors are logged, the comment stays in any case.
     def deliver(_journal) = nil
 
-    def delivered?(_journal) = false
+    # How the comment was delivered to this audience, nil if it wasn't sent through it.
+    def delivery(_journal) = nil
 
-    def delivered_label = nil
+    # Comments whose delivery changed after the given time, so the activity can show the new state.
+    def delivery_changed_journal_ids(work_package:, since:) = [] # rubocop:disable Lint/UnusedMethodArgument
   end
 end

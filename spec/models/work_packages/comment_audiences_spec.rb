@@ -38,9 +38,10 @@ RSpec.describe WorkPackages::CommentAudiences do
     instance_double(WorkPackages::CommentAudience,
                     key: "letter",
                     available?: true,
-                    delivered?: delivered)
+                    delivery:,
+                    delivery_changed_journal_ids: [1, 2])
   end
-  let(:delivered) { true }
+  let(:delivery) { WorkPackages::CommentDelivery.new(state: :delivered, label: "Sent by letter", icon: :mail) }
 
   before do
     allow(described_class).to receive(:registry).and_return(
@@ -98,16 +99,16 @@ RSpec.describe WorkPackages::CommentAudiences do
     end
   end
 
-  describe ".delivered_to" do
-    it "returns the audience the comment was delivered to" do
-      expect(described_class.delivered_to(journal)).to eq(letter)
+  describe ".delivery" do
+    it "returns how the comment was delivered" do
+      expect(described_class.delivery(journal)).to eq(delivery)
     end
 
     context "when the comment was delivered to no one outside of OpenProject" do
-      let(:delivered) { false }
+      let(:delivery) { nil }
 
       it "returns nothing" do
-        expect(described_class.delivered_to(journal)).to be_nil
+        expect(described_class.delivery(journal)).to be_nil
       end
     end
 
@@ -115,8 +116,14 @@ RSpec.describe WorkPackages::CommentAudiences do
       let(:journal) { build_stubbed(:project_journal) }
 
       it "refuses it" do
-        expect { described_class.delivered_to(journal) }.to raise_error(ArgumentError, /Project journals/)
+        expect { described_class.delivery(journal) }.to raise_error(ArgumentError, /Project journals/)
       end
+    end
+  end
+
+  describe ".delivery_changed_journal_ids" do
+    it "collects the comments of all audiences whose delivery changed" do
+      expect(described_class.delivery_changed_journal_ids(work_package:, since: 1.minute.ago)).to eq([1, 2])
     end
   end
 end

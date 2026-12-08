@@ -90,15 +90,16 @@
                     end
                   end
 
-                  if delivered_to
+                  if delivery
                     header_end_container.with_column(mr: 2) do
                       render(
                         Primer::Beta::Octicon.new(
-                          delivered_to.icon,
+                          delivery.icon,
                           size: :small,
-                          aria: { label: delivered_to.delivered_label },
+                          aria: { label: delivery.label },
+                          title: delivery.label,
                           data: { test_selector: "op-journal-delivered-icon" },
-                          color: :severe
+                          color: delivery_icon_color
                         )
                       )
                     end
