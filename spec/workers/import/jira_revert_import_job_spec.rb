@@ -197,7 +197,7 @@ RSpec.describe Import::JiraRevertImportJob do
 
     context "when the type's workflow starts in the imported status, as the import sets it up" do
       let!(:status) { create(:status) }
-      let!(:type) { create(:type, default_status_id: status.id) }
+      let!(:type) { create(:type, default_status: status) }
 
       it "deletes the type, its workflow and the status" do
         workflow = type.default_variant.workflow
