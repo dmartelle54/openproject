@@ -16,3 +16,20 @@
 
 # Source maps: debug-only, not needed at runtime
 *.map
+
+# Enterprise upsale / marketing videos (Sprockets): only used on admin upsale
+# pages, not the core UI. ~15MB.
+/app/assets/videos
+
+# Angular notification-center + sharing teaser videos: ~8MB, non-critical.
+/public/assets/frontend/assets/videos
+
+# Crowdin translations (163 files, ~18MB): loaded via i18n.load_path, but the
+# deployment runs English (default_locale :en + fallbacks). Dropping them keeps
+# the language switcher populated (Redmine::I18n globs config/locales/**) while
+# every locale renders English. ~18MB.
+/config/locales/crowdin
+
+# Teaser images + generated locale artifacts: not in the i18n load_path.
+/config/locales/media
+/config/locales/generated
