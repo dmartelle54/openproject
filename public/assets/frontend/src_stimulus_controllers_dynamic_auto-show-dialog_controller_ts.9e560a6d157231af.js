@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkOpenProject=self.webpackChunkOpenProject||[]).push([["src_stimulus_controllers_dynamic_auto-show-dialog_controller_ts"],{43271:(o,e,l)=>{l.r(e),l.d(e,{default:()=>AutoShowDialogController});var t=l(8255);class AutoShowDialogController extends t.xI{connect(){this.element.showModal()}}}}]);
+//# sourceMappingURL=src_stimulus_controllers_dynamic_auto-show-dialog_controller_ts.9e560a6d157231af.js.map
