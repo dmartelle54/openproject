@@ -13,3 +13,6 @@
 /modules/*/spec
 /modules/*/test
 /modules/bim/files
+
+# Source maps: debug-only, not needed at runtime
+*.map
