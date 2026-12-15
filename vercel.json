@@ -4,5 +4,10 @@
   ],
   "routes": [
     { "src": "/(.*)", "dest": "config.ru" }
-  ]
+  ],
+  "functions": {
+    "config.ru": {
+      "maxDuration": 300
+    }
+  }
 }
