@@ -1,13 +1,8 @@
 {
   "builds": [
-    { "src": "config.ru", "use": "@vercel/ruby" }
+    { "src": "config.ru", "use": "@vercel/ruby", "config": { "maxDuration": 300 } }
   ],
   "routes": [
     { "src": "/(.*)", "dest": "config.ru" }
-  ],
-  "functions": {
-    "config.ru": {
-      "maxDuration": 300
-    }
-  }
+  ]
 }
