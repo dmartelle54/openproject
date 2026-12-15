@@ -1,0 +1,15 @@
+# Non-runtime files: keep the serverless function under Vercel's 250MB limit.
+/docs
+/spec
+/frontend
+/screenshots
+/lookbook
+/docker
+/packaging
+/.github
+/coverage
+/tmp
+/log
+/modules/*/spec
+/modules/*/test
+/modules/bim/files
