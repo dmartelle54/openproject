@@ -33,3 +33,9 @@
 # Teaser images + generated locale artifacts: not in the i18n load_path.
 /config/locales/media
 /config/locales/generated
+
+# Per-module Crowdin translations (bim/storages/meeting/etc., ~10.6MB): same
+# English-only rationale as the root crowdin cut. Each module's en.yml +
+# js-en.yml stay (loaded by Rails' engine locale mechanism), so module UIs
+# still render English.
+/modules/*/config/locales/crowdin
