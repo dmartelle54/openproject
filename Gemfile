@@ -33,7 +33,7 @@ source "https://rubygems.org", cooldown: 7
 # then we can use the new bundler syntax `ruby file: '.ruby-version'`.
 # https://github.com/heroku/heroku-buildpack-ruby/issues/1408#issuecomment-1841596215
 
-ruby "3.3.6"
+ruby "~> 3.3"
 
 gem "actionpack-xml_parser", "~> 2.0.0"
 gem "activerecord-import", "~> 3.0.1"
