@@ -378,7 +378,7 @@ gem "disposable", "~> 0.6.2"
 
 platforms :mri, :mingw, :x64_mingw do
   group :postgres do
-    gem "pg", "~> 1.5.0"
+    gem "pg", "~> 1.6"
   end
 
   # Support application loading when no database exists yet.
