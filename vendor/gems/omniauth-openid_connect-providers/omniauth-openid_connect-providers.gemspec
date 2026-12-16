@@ -12,7 +12,7 @@ Gem::Specification.new do |spec|
   spec.homepage      = "https://github.com/finnlabs/omniauth-openid_connect-providers"
   spec.license       = "GPLv3"
 
-  spec.files         = `git ls-files`.split($/)
+  spec.files         = Dir.glob("{lib,bin,ext}/**/*").select { |f| File.file?(f) }
   spec.executables   = spec.files.grep(%r{^bin/}) { |f| File.basename(f) }
   spec.test_files    = spec.files.grep(%r{^(test|spec|features)/})
   spec.require_paths = ["lib"]

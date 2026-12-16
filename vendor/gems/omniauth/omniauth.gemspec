@@ -12,7 +12,7 @@ Gem::Specification.new do |spec|
   spec.authors       = ['Michael Bleigh', 'Erik Michaels-Ober', 'Tom Milewski']
   spec.description   = 'A generalized Rack framework for multiple-provider authentication.'
   spec.email         = ['michael@intridea.com', 'sferik@gmail.com', 'tmilewski@gmail.com']
-  spec.files         = `git ls-files -z`.split("\x0").reject { |f| f.start_with?('spec/') }
+  spec.files         = Dir.glob("{lib,bin,ext}/**/*").select { |f| File.file?(f) }
   spec.homepage      = 'https://github.com/omniauth/omniauth'
   spec.licenses      = %w[MIT]
   spec.name          = 'omniauth'
