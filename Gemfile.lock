@@ -6,7 +6,8 @@ GIT
     capybara_accessible_selectors (0.11.0)
       capybara (~> 3.36)
 
-GIT
+PATH
+  remote: vendor/gems/md-to-pdf
   remote: https://github.com/opf/md-to-pdf
   revision: fe05b4f8bae8fd46f4fa93b8e0adee6295ef7388
   ref: fe05b4f8bae8fd46f4fa93b8e0adee6295ef7388
@@ -22,7 +23,8 @@ GIT
       prawn-table (~> 0.2)
       text-hyphen (~> 1.5)
 
-GIT
+PATH
+  remote: vendor/gems/omniauth
   remote: https://github.com/opf/omniauth
   revision: fe862f986b2e846e291784d2caa3d90a658c67f0
   ref: fe862f986b2e846e291784d2caa3d90a658c67f0
@@ -31,7 +33,8 @@ GIT
       hashie (>= 3.4.6, < 3.7.0)
       rack (>= 1.6.2, < 3)
 
-GIT
+PATH
+  remote: vendor/gems/omniauth-openid-connect
   remote: https://github.com/opf/omniauth-openid-connect.git
   revision: d63f5967514d10db9ddece798dadfa2ac532cbe0
   ref: d63f5967514d10db9ddece798dadfa2ac532cbe0
@@ -41,7 +44,8 @@ GIT
       omniauth (~> 1.6)
       openid_connect (~> 2.2.0)
 
-GIT
+PATH
+  remote: vendor/gems/omniauth-openid_connect-providers
   remote: https://github.com/opf/omniauth-openid_connect-providers.git
   revision: c7e2498a8b093cfc5693d4960cae2e903a5e10cd
   ref: c7e2498a8b093cfc5693d4960cae2e903a5e10cd
