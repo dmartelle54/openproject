@@ -8,9 +8,6 @@ GIT
 
 PATH
   remote: vendor/gems/md-to-pdf
-  remote: https://github.com/opf/md-to-pdf
-  revision: fe05b4f8bae8fd46f4fa93b8e0adee6295ef7388
-  ref: fe05b4f8bae8fd46f4fa93b8e0adee6295ef7388
   specs:
     md_to_pdf (0.1.2)
       color_conversion (~> 0.1)
@@ -25,9 +22,6 @@ PATH
 
 PATH
   remote: vendor/gems/omniauth
-  remote: https://github.com/opf/omniauth
-  revision: fe862f986b2e846e291784d2caa3d90a658c67f0
-  ref: fe862f986b2e846e291784d2caa3d90a658c67f0
   specs:
     omniauth (1.9.0)
       hashie (>= 3.4.6, < 3.7.0)
@@ -35,9 +29,6 @@ PATH
 
 PATH
   remote: vendor/gems/omniauth-openid-connect
-  remote: https://github.com/opf/omniauth-openid-connect.git
-  revision: d63f5967514d10db9ddece798dadfa2ac532cbe0
-  ref: d63f5967514d10db9ddece798dadfa2ac532cbe0
   specs:
     omniauth-openid-connect (0.4.0)
       addressable (~> 2.5)
@@ -46,9 +37,6 @@ PATH
 
 PATH
   remote: vendor/gems/omniauth-openid_connect-providers
-  remote: https://github.com/opf/omniauth-openid_connect-providers.git
-  revision: c7e2498a8b093cfc5693d4960cae2e903a5e10cd
-  ref: c7e2498a8b093cfc5693d4960cae2e903a5e10cd
   specs:
     omniauth-openid_connect-providers (0.2.0)
       omniauth-openid-connect (>= 0.2.1)
